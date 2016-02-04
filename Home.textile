@@ -1,16 +1,21 @@
 Welcome to the COEJOBFAIR wiki!
 
-Here I will try to lay out all the functions and troubleshooting for the program.
+Here I will lay out all the functions and troubleshooting for the program.
 
 ## # Setup
 
 First of all we need to know how to setup for The Job Fair.  
 
-1. Physical Side
-
 On the Actual interfaced side (I.E. laptops and hardware at the jobfair), all laptops need to be
-* connected to WiFi
+* connected to WiFi (Ethernet)
 * Have the COE-JOBFAIR program installed
 * Connected to the TTU VPN
-* Have the ODBC connection configured. (See ODBC connection section)
+* Have the ODBC connection configured (See ODBC connection section)
+* Printer and Card Scanner Connected
+* Make sure that laptop is powered and blue light shines on printer.
 
+
+## # Errors
+
+1. Message Box Errors (POP-UP)
+* 
