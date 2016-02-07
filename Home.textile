@@ -23,5 +23,8 @@ On the Actual interfaced side (I.E. laptops and hardware at the jobfair), all la
 ** Check power to printer
 ** Check connections from printers to laptop
 * "Please Ask for Help (Connection Error)"
+** Make sure VPN is setup
+** Check Wifi Connection
 * "Please Ask for Help (Database Error)"
-*
+** Make sure that the server is up and running
+** Check connection settings
