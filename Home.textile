@@ -8,6 +8,7 @@ First of all we need to know how to setup for The Job Fair.
 
 On the Actual interfaced side (I.E. laptops and hardware at the jobfair), all laptops need to be
 * connected to WiFi (Ethernet)
+* have pre-intall drivers and .Net installed
 * Have the COE-JOBFAIR program installed
 * Connected to the TTU VPN
 * Have the ODBC connection configured (See ODBC connection section)
