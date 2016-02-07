@@ -18,4 +18,10 @@ On the Actual interfaced side (I.E. laptops and hardware at the jobfair), all la
 ## # Errors
 
 1. Message Box Errors (POP-UP)
-* 
+
+* "Please Ask for help (Printer Error)"
+** Check power to printer
+** Check connections from printers to laptop
+* "Please Ask for Help (Connection Error)"
+* "Please Ask for Help (Database Error)"
+*
