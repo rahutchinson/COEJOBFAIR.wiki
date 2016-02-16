@@ -1,4 +1,4 @@
-# ODBC Connection
+## ODBC Connection
 
 The ODBC source setup connects the program to the database that is being used.
 
